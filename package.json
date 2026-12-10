@@ -38,7 +38,7 @@
         "obsidian": "^1.14.4"
     },
     "engines": {
-        "node": ">=26.13.1"
+        "node": ">=26.15.0"
     },
     "devDependencies": {
         "@types/jest": "^30.0.0",
